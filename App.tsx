@@ -120,8 +120,6 @@ const App: React.FC = () => {
                 <a href="https://www.instagram.com/bienestaryluz_/" target="_blank" className="text-spa-dark/60 hover:text-spa-accent transition-colors">
                   <span className="text-xs uppercase font-bold tracking-[0.2em]">Instagram</span>
                 </a>
-                <span className="text-spa-dark/10">•</span>
-                <span className="text-xs uppercase font-bold tracking-[0.2em] text-spa-dark/60">Facebook</span>
               </div>
             </div>
             

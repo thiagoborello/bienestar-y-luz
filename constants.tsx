@@ -122,6 +122,22 @@ export const TREATMENTS: Treatment[] = [
     duration: 150,
     price: 45000,
     category: 'Ritual'
+  },
+  {
+    id: '16',
+    name: 'Pack Drenaje & Liviandad',
+    description: '5 Sesiones de Presoterapia. Programa enfocado en activar el sistema linfático, reducir retención de líquidos y mejorar la circulación.',
+    duration: 45,
+    price: 85000,
+    category: 'Terapéutico'
+  },
+  {
+    id: '17',
+    name: 'Pack Piernas Cansadas',
+    description: 'Programa Intensivo de Drenaje y Liviandad. Incluye Presoterapia, gel descongestivo frío y masaje drenante en piernas.',
+    duration: 90,
+    price: 40000,
+    category: 'Terapéutico'
   }
 ];
 
