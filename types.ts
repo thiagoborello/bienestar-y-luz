@@ -5,7 +5,7 @@ export interface Treatment {
   description: string;
   duration: number; // en minutos
   price: number;
-  category: 'Relajante' | 'Terapéutico' | 'Facial' | 'Ritual';
+  category: 'Relajante' | 'Corporal' | 'Facial' | 'Ritual' | 'Pack';
 }
 
 export interface BookingState {

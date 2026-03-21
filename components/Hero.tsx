@@ -12,7 +12,7 @@ const Hero: React.FC = () => {
         <div className="flex items-center justify-center space-x-4 mb-8">
           <div className="w-12 h-px bg-spa-accent/30" />
           <span className="text-spa-accent font-bold tracking-[0.4em] uppercase text-xs md:text-sm block">
-            Estética integra
+            Estética integral
           </span>
           <div className="w-12 h-px bg-spa-accent/30" />
         </div>
@@ -21,17 +21,17 @@ const Hero: React.FC = () => {
           Bienestar y luz
         </h1>
         
-        <h2 className="text-2xl md:text-4xl italic font-serif text-spa-dark/80 mb-12 tracking-wide">
+        <h2 className="text-xl md:text-2xl italic font-serif text-spa-dark/80 mb-12 tracking-wide">
           Belleza y calma en un solo lugar
         </h2>
         
         <div className="inline-block bg-white/40 backdrop-blur-md p-8 md:p-10 rounded-[3rem] border border-spa-primary/40 shadow-xl max-w-3xl mx-auto transform transition-transform hover:scale-[1.01] duration-700">
-          <p className="text-xl md:text-2xl text-spa-dark font-bold tracking-tight mb-4">
+          <p className="text-lg md:text-xl text-spa-dark font-bold tracking-tight mb-4">
             Masajes terapéuticos • Corporales • Faciales
           </p>
           <div className="flex flex-col md:flex-row items-center justify-center gap-4 text-spa-accent">
-            <p className="text-base md:text-lg text-spa-dark/70 font-medium">
-              Okido-yoga • Manos y Pies • Podología
+            <p className="text-sm md:text-base text-spa-dark/70 font-medium">
+              Okido-yoga • Manicura • Podología
             </p>
             <span className="hidden md:block w-1.5 h-1.5 rounded-full bg-spa-gold/30" />
             <div className="flex items-center space-x-2">

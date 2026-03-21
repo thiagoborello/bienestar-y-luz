@@ -5,7 +5,7 @@ import { Icons } from '../constants';
 import { Message } from '../types';
 
 const AIConcierge: React.FC = () => {
-  const welcomeMessage = `¡Bienvenido a Bienestar y luz - Estética integra! 🌿✨
+  const welcomeMessage = `¡Bienvenido a Bienestar y luz - Estética integral! 🌿✨
 
 Belleza y calma en un solo lugar. 
 
@@ -52,7 +52,7 @@ Nos encontramos en Galeria Avenida San Martín, General Belgrano, Buenos Aires 7
       <div className="max-w-4xl mx-auto px-4">
         <div className="text-center mb-12">
           <span className="text-accent-gold font-bold tracking-widest uppercase text-sm block mb-2">Atención Personalizada</span>
-          <h2 className="text-4xl md:text-5xl mb-4 font-bold">Tu Conserje de Bienestar</h2>
+          <h2 className="text-4xl md:text-5xl mb-4 font-bold font-serif italic">Tu Conserje de Bienestar</h2>
           <p className="text-spa-dark/80 text-lg max-w-xl mx-auto font-medium">
             Descubre el tratamiento ideal según tus necesidades. Belleza y calma diseñadas para ti.
           </p>

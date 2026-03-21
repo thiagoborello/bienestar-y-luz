@@ -25,7 +25,7 @@ const Testimonials: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4">
         <div className="text-center mb-16">
           <span className="text-[#a6844a] font-bold tracking-[0.2em] uppercase text-xs block mb-3">Experiencias</span>
-          <h2 className="text-4xl md:text-5xl text-[#2d2a26] mb-6 font-bold italic">Lo que dicen nuestras clientas</h2>
+          <h2 className="text-4xl md:text-5xl text-[#2d2a26] mb-6 font-bold italic font-serif">Lo que dicen nuestras clientas</h2>
           <div className="w-16 h-1 bg-[#b89a67]/40 mx-auto" />
         </div>
 

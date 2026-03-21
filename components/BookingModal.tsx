@@ -40,7 +40,7 @@ const BookingModal: React.FC<BookingModalProps> = ({ treatmentId, onClose }) => 
             <span className="bg-[#a6844a] text-white text-[10px] font-bold px-4 py-1.5 rounded-full uppercase tracking-[0.2em] mb-6 shadow-lg shadow-[#a6844a]/20">
               {treatment?.category}
             </span>
-            <h3 className="text-3xl md:text-4xl text-white font-bold mb-3 tracking-tight">{treatment?.name}</h3>
+            <h3 className="text-3xl md:text-4xl text-white font-bold mb-3 tracking-tight font-serif italic">{treatment?.name}</h3>
             <div className="flex items-center space-x-3 text-[#a6844a] font-bold text-sm uppercase tracking-widest">
               <span>{treatment?.duration} minutos</span>
               <span className="w-1.5 h-1.5 rounded-full bg-[#a6844a]/30" />
@@ -56,7 +56,7 @@ const BookingModal: React.FC<BookingModalProps> = ({ treatmentId, onClose }) => 
 
         <div className="p-8 pt-12 overflow-y-auto">
           <div className="text-center mb-8">
-            <h4 className="text-xl font-bold text-spa-dark mb-2">Reserva tu cita</h4>
+            <h4 className="text-xl font-bold text-spa-dark mb-2 font-serif">Reserva tu cita</h4>
             <p className="text-spa-dark/60 text-sm italic">Selecciona a una profesional para coordinar por WhatsApp</p>
           </div>
           

@@ -17,7 +17,7 @@ export const TREATMENTS: Treatment[] = [
     description: 'Alivia tensiones localizadas y dolores musculares con técnicas específicas en zonas de mayor rigidez como espalda, cuello y hombros.',
     duration: 50,
     price: 25000,
-    category: 'Terapéutico'
+    category: 'Corporal'
   },
   {
     id: '3',
@@ -25,7 +25,7 @@ export const TREATMENTS: Treatment[] = [
     description: 'Drenaje linfático mecánico con gel descongestivo. Reduce retención de líquidos y mejora la sensación de piernas cansadas.',
     duration: 45,
     price: 25000,
-    category: 'Terapéutico'
+    category: 'Corporal'
   },
   {
     id: '4',
@@ -33,7 +33,7 @@ export const TREATMENTS: Treatment[] = [
     description: 'Estimula la musculatura y activa la circulación. Tonifica y complementa tratamientos corporales. ¡Gratis con la compra de packs!',
     duration: 15,
     price: 15000,
-    category: 'Terapéutico'
+    category: 'Corporal'
   },
   {
     id: '5',
@@ -41,7 +41,7 @@ export const TREATMENTS: Treatment[] = [
     description: 'Tecnología avanzada para la reducción permanente del vello. Segura y eficaz para una piel más suave y libre de foliculitis.',
     duration: 30,
     price: 35000,
-    category: 'Terapéutico'
+    category: 'Corporal'
   },
   {
     id: '6',
@@ -49,7 +49,7 @@ export const TREATMENTS: Treatment[] = [
     description: 'Tratamiento modelador y reafirmante con instrumentos de madera. Reduce celulitis y activa el sistema linfático.',
     duration: 30,
     price: 20000,
-    category: 'Terapéutico'
+    category: 'Corporal'
   },
   {
     id: '7',
@@ -57,7 +57,7 @@ export const TREATMENTS: Treatment[] = [
     description: 'Ultrasonido focalizado de alta intensidad para reducir adiposidad y reafirmar tejidos sin dañar la superficie cutánea.',
     duration: 25,
     price: 20000,
-    category: 'Terapéutico'
+    category: 'Corporal'
   },
   {
     id: '8',
@@ -65,7 +65,7 @@ export const TREATMENTS: Treatment[] = [
     description: 'Shock térmico que combina frío y calor para tensar la piel y favorecer la lipólisis. Ideal para abdomen, piernas y glúteos.',
     duration: 30,
     price: 20000,
-    category: 'Terapéutico'
+    category: 'Corporal'
   },
   {
     id: '9',
@@ -105,7 +105,7 @@ export const TREATMENTS: Treatment[] = [
     description: 'Intensivo de 10 Sesiones de HIFU + Tratamiento Corporal a elección (Maderoterapia, Presoterapia o Crioradiofrecuencia).',
     duration: 60,
     price: 95000,
-    category: 'Terapéutico'
+    category: 'Pack'
   },
   {
     id: '14',
@@ -129,7 +129,7 @@ export const TREATMENTS: Treatment[] = [
     description: '5 Sesiones de Presoterapia. Programa enfocado en activar el sistema linfático, reducir retención de líquidos y mejorar la circulación.',
     duration: 45,
     price: 85000,
-    category: 'Terapéutico'
+    category: 'Pack'
   },
   {
     id: '17',
@@ -137,7 +137,7 @@ export const TREATMENTS: Treatment[] = [
     description: 'Programa Intensivo de Drenaje y Liviandad. Incluye Presoterapia, gel descongestivo frío y masaje drenante en piernas.',
     duration: 90,
     price: 40000,
-    category: 'Terapéutico'
+    category: 'Pack'
   }
 ];
 
@@ -145,8 +145,8 @@ export const Icons = {
   Leaf: () => (
     <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M50 25 C56 40 56 55 50 70 C44 55 44 40 50 25 Z" fill="#b89a67" />
-      <path d="M47 70 C32 70 20 62 25 50 C30 62 42 67 47 70 Z" fill="#8ca37a" />
-      <path d="M53 70 C68 70 80 62 75 50 C70 62 58 67 53 70 Z" fill="#8ca37a" />
+      <path d="M47 70 C32 70 20 62 25 50 C30 62 42 67 47 70 Z" fill="#00cc00" />
+      <path d="M53 70 C68 70 80 62 75 50 C70 62 58 67 53 70 Z" fill="#00cc00" />
     </svg>
   ),
   Calendar: () => (

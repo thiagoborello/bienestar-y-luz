@@ -11,7 +11,7 @@ const App: React.FC = () => {
   const [selectedTreatment, setSelectedTreatment] = useState<string | null>(null);
   const [activeCategory, setActiveCategory] = useState<string>('Todos');
 
-  const categories = ['Todos', 'Relajante', 'Terapéutico', 'Facial', 'Ritual'];
+  const categories = ['Todos', 'Relajante', 'Corporal', 'Facial', 'Ritual', 'Pack'];
 
   const filteredTreatments = activeCategory === 'Todos' 
     ? TREATMENTS 
@@ -94,7 +94,7 @@ const App: React.FC = () => {
               </p>
               <div className="grid grid-cols-2 gap-8">
                 <div>
-                  <h4 className="font-bold text-spa-dark uppercase tracking-widest text-xs mb-3">Estética Integra</h4>
+                  <h4 className="font-bold text-spa-dark uppercase tracking-widest text-xs mb-3">Estética Integral</h4>
                   <p className="text-sm text-spa-dark/60 leading-relaxed">Tratamientos faciales y corporales con tecnología de vanguardia.</p>
                 </div>
                 <div>
@@ -148,7 +148,7 @@ const App: React.FC = () => {
           
           <div className="pt-12 border-t border-spa-dark/5 flex flex-col md:flex-row justify-between items-center gap-6">
             <p className="text-[10px] text-spa-dark/30 uppercase font-black tracking-[0.5em]">
-              © 2024 Bienestar y luz • Estética integra
+              © 2024 Bienestar y luz • Estética integral
             </p>
             <div className="flex items-center space-x-2 text-[10px] text-spa-dark/30 uppercase font-black tracking-[0.2em]">
               <span>Hecho con amor</span>
